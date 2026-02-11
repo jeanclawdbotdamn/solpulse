@@ -1,0 +1,565 @@
+{
+  "version": "1.0",
+  "agent": "SolPulse",
+  "timestamp": "2026-02-11T16:03:09.978187Z",
+  "scan_duration_sec": 36.5,
+  "sol_price": {
+    "price_usd": 79.83,
+    "change_24h_pct": -5.174174009674322,
+    "market_cap_usd": 45368738023.09601
+  },
+  "network": {
+    "timestamp": "2026-02-11T16:02:43.091431Z",
+    "slot": 399575453,
+    "block_height": 377690735,
+    "block_time": 1770825747,
+    "epoch": {
+      "absoluteSlot": 399575451,
+      "blockHeight": 377690729,
+      "epoch": 924,
+      "slotIndex": 407451,
+      "slotsInEpoch": 432000,
+      "transactionCount": 487185759521
+    },
+    "epoch_progress_pct": 94.32,
+    "tps": {
+      "current": 3654.7,
+      "max_recent": 3799.1,
+      "min_recent": 3422.0,
+      "samples": 15
+    },
+    "avg_slot_time_sec": 0.3914,
+    "performance_samples": [
+      {
+        "numNonVoteTransactions": 97629,
+        "numSlots": 155,
+        "numTransactions": 217857,
+        "samplePeriodSecs": 60,
+        "slot": 399575486
+      },
+      {
+        "numNonVoteTransactions": 95041,
+        "numSlots": 155,
+        "numTransactions": 214515,
+        "samplePeriodSecs": 60,
+        "slot": 399575331
+      },
+      {
+        "numNonVoteTransactions": 98586,
+        "numSlots": 155,
+        "numTransactions": 215497,
+        "samplePeriodSecs": 60,
+        "slot": 399575176
+      },
+      {
+        "numNonVoteTransactions": 98909,
+        "numSlots": 154,
+        "numTransactions": 218155,
+        "samplePeriodSecs": 60,
+        "slot": 399575021
+      },
+      {
+        "numNonVoteTransactions": 104430,
+        "numSlots": 153,
+        "numTransactions": 223090,
+        "samplePeriodSecs": 60,
+        "slot": 399574867
+      },
+      {
+        "numNonVoteTransactions": 106075,
+        "numSlots": 152,
+        "numTransactions": 223598,
+        "samplePeriodSecs": 60,
+        "slot": 399574714
+      },
+      {
+        "numNonVoteTransactions": 106324,
+        "numSlots": 146,
+        "numTransactions": 219716,
+        "samplePeriodSecs": 60,
+        "slot": 399574562
+      },
+      {
+        "numNonVoteTransactions": 106600,
+        "numSlots": 156,
+        "numTransactions": 227263,
+        "samplePeriodSecs": 60,
+        "slot": 399574416
+      },
+      {
+        "numNonVoteTransactions": 103875,
+        "numSlots": 152,
+        "numTransactions": 218212,
+        "samplePeriodSecs": 60,
+        "slot": 399574260
+      },
+      {
+        "numNonVoteTransactions": 102789,
+        "numSlots": 154,
+        "numTransactions": 221724,
+        "samplePeriodSecs": 60,
+        "slot": 399574108
+      },
+      {
+        "numNonVoteTransactions": 108194,
+        "numSlots": 155,
+        "numTransactions": 227947,
+        "samplePeriodSecs": 60,
+        "slot": 399573954
+      },
+      {
+        "numNonVoteTransactions": 105436,
+        "numSlots": 153,
+        "numTransactions": 224136,
+        "samplePeriodSecs": 60,
+        "slot": 399573799
+      },
+      {
+        "numNonVoteTransactions": 103675,
+        "numSlots": 154,
+        "numTransactions": 222424,
+        "samplePeriodSecs": 60,
+        "slot": 399573646
+      },
+      {
+        "numNonVoteTransactions": 91541,
+        "numSlots": 153,
+        "numTransactions": 209755,
+        "samplePeriodSecs": 60,
+        "slot": 399573492
+      },
+      {
+        "numNonVoteTransactions": 86999,
+        "numSlots": 153,
+        "numTransactions": 205320,
+        "samplePeriodSecs": 60,
+        "slot": 399573339
+      }
+    ]
+  },
+  "validators": {
+    "total_current": 786,
+    "total_delinquent": 19,
+    "total_validators": 805,
+    "total_active_stake_sol": 418036348.28,
+    "delinquent_stake_sol": 34893.44,
+    "delinquent_pct": 2.36,
+    "top_validators": [
+      {
+        "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
+        "stake_sol": 14548118.35,
+        "commission": 0,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+        "stake_sol": 13073236.5,
+        "commission": 0,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
+        "stake_sol": 12611310.0,
+        "commission": 7,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
+        "stake_sol": 11116010.01,
+        "commission": 0,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+        "stake_sol": 8547240.74,
+        "commission": 7,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+        "stake_sol": 8068451.27,
+        "commission": 5,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "3JD3jMmnR6g88qff2WZ3cMHJRjJMUk9yVZtmYTYeFrXf",
+        "stake_sol": 7597087.05,
+        "commission": 0,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
+        "stake_sol": 7252248.01,
+        "commission": 5,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
+        "stake_sol": 7179425.09,
+        "commission": 7,
+        "last_vote": 399575460
+      },
+      {
+        "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
+        "stake_sol": 6664306.51,
+        "commission": 0,
+        "last_vote": 399575460
+      }
+    ]
+  },
+  "whales": [
+    {
+      "address": "9WzDXwBbmkg8...AWWM",
+      "full_address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "name": "Binance Hot Wallet",
+      "balance_sol": 13408915.3399,
+      "recent_transactions": [
+        {
+          "signature": "23LyYVFPZYEnAHiW6ro4...",
+          "slot": 399569839,
+          "block_time": 1770823552,
+          "status": "success"
+        },
+        {
+          "signature": "3isKLQdXyVTGk8eP56rz...",
+          "slot": 399564900,
+          "block_time": 1770821619,
+          "status": "success"
+        },
+        {
+          "signature": "5eLoAyajTAYt8PjnwhWC...",
+          "slot": 399515426,
+          "block_time": 1770802217,
+          "status": "success"
+        },
+        {
+          "signature": "4AQVULQYQTtg1JVWhDmm...",
+          "slot": 399514470,
+          "block_time": 1770801840,
+          "status": "success"
+        },
+        {
+          "signature": "2io1CBYDjEA2pxaMBtNK...",
+          "slot": 399512826,
+          "block_time": 1770801197,
+          "status": "success"
+        }
+      ],
+      "tx_count": 5
+    },
+    {
+      "address": "2AQdpHJ2JpcE...Picm",
+      "full_address": "2AQdpHJ2JpcEgPiATUXjQxA8QmafFegfQwSLWSprPicm",
+      "name": "Coinbase",
+      "balance_sol": 35275.081,
+      "recent_transactions": [
+        {
+          "signature": "3tJxmcE9Xu6tsS1b9SDP...",
+          "slot": 399575447,
+          "block_time": 1770825745,
+          "status": "success"
+        },
+        {
+          "signature": "2sfMQ2G7jd8jWqMPXpUW...",
+          "slot": 399575409,
+          "block_time": 1770825730,
+          "status": "success"
+        },
+        {
+          "signature": "5iGMAm9VomkQYXNK7MbG...",
+          "slot": 399575401,
+          "block_time": 1770825727,
+          "status": "success"
+        },
+        {
+          "signature": "4fsVgSTJnstjcyzysxio...",
+          "slot": 399575373,
+          "block_time": 1770825716,
+          "status": "success"
+        },
+        {
+          "signature": "398UjkMZxSRRsG32Ect1...",
+          "slot": 399575329,
+          "block_time": 1770825699,
+          "status": "success"
+        }
+      ],
+      "tx_count": 5
+    },
+    {
+      "address": "H8sMJSCQxfKi...3WjS",
+      "full_address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+      "name": "FTX (Alameda)",
+      "balance_sol": 120314.7725,
+      "recent_transactions": [],
+      "tx_count": 0
+    },
+    {
+      "address": "3yFwqXBfZY4j...Dy1E",
+      "full_address": "3yFwqXBfZY4jBVUafQ1YEXw189y2dN3V5KQq9uzBDy1E",
+      "name": "Kraken",
+      "balance_sol": 1.0014,
+      "recent_transactions": [],
+      "tx_count": 0
+    },
+    {
+      "address": "GJRs4FwHtemZ...7npE",
+      "full_address": "GJRs4FwHtemZ5ZE9x3FNvJ8TMwitKTh21yxdRPqn7npE",
+      "name": "Phantom Treasury",
+      "balance_sol": 35991.4688,
+      "recent_transactions": [],
+      "tx_count": 0
+    },
+    {
+      "address": "5tzFkiKscXHK...uAi9",
+      "full_address": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+      "name": "Jupiter Aggregator",
+      "balance_sol": 1861826.3646,
+      "recent_transactions": [],
+      "tx_count": 0
+    }
+  ],
+  "programs": [
+    {
+      "program": "Jupiter v6",
+      "address": "JUP6LkbZbjS1...TaV4",
+      "full_address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Raydium AMM",
+      "address": "675kPX9MHTjS...1Mp8",
+      "full_address": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Orca Whirlpool",
+      "address": "whirLbMiicVd...tyCc",
+      "full_address": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Raydium CLMM",
+      "address": "CAMMCzo5YL8w...rWqK",
+      "full_address": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Mercurial/Meteora",
+      "address": "MERLuDFBMmsH...HKky",
+      "full_address": "MERLuDFBMmsHnsBPZw2sDQZHvXFMwp8EdjudcU2HKky",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Marinade Finance",
+      "address": "MarBmsSgKXdr...q7aD",
+      "full_address": "MarBmsSgKXdrN1egZf5sqe1TMai9K1rChYNDJgjq7aD",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Serum/OpenBook",
+      "address": "srmqPvymJeFK...JtPX",
+      "full_address": "srmqPvymJeFKQ4zGQed1GFppgkRHL9kaELCbyksJtPX",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Phoenix DEX",
+      "address": "PhoeNiXZ8ByJ...qdXY",
+      "full_address": "PhoeNiXZ8ByJGLkxNfZRnkUfjvmuYqLR89jjFHGqdXY",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Tensor",
+      "address": "TCMPhJdwDryo...ZsDp",
+      "full_address": "TCMPhJdwDryooaGtiocG1u3xcYbRpiJzb283XfCZsDp",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    },
+    {
+      "program": "Magic Eden v2",
+      "address": "M2mx93ekt1fm...aF7K",
+      "full_address": "M2mx93ekt1fmXSVkTrUL9xVFHkmME8HTUi5Cyc5aF7K",
+      "recent_tx_count": 0,
+      "latest_slot": null,
+      "latest_time": null,
+      "status": "quiet"
+    }
+  ],
+  "defi": {
+    "solana_tvl": 6368361041.276718,
+    "solana_tvl_formatted": "$6.37B",
+    "solana_rank": 2,
+    "top_protocols": [
+      {
+        "name": "Kamino Lend",
+        "tvl": 1649274797.1468108,
+        "category": "Lending",
+        "change_1d": -1.8988893517773562,
+        "change_7d": -8.09863079767888
+      },
+      {
+        "name": "Binance CEX",
+        "tvl": 1503554052.9216754,
+        "category": "CEX",
+        "change_1d": -2.4932063954866663,
+        "change_7d": -10.047344549763949
+      },
+      {
+        "name": "Jito Liquid Staking",
+        "tvl": 1092043854.9278388,
+        "category": "Liquid Staking",
+        "change_1d": -4.604149155292731,
+        "change_7d": -19.193323280862003
+      },
+      {
+        "name": "DoubleZero Staked SOL",
+        "tvl": 1075636105.836428,
+        "category": "Liquid Staking",
+        "change_1d": -3.208445251910902,
+        "change_7d": -14.047701323383762
+      },
+      {
+        "name": "Jupiter Lend",
+        "tvl": 1057264791.5147923,
+        "category": "Lending",
+        "change_1d": -0.771829489528713,
+        "change_7d": -2.364188869428645
+      },
+      {
+        "name": "Raydium AMM",
+        "tvl": 982346728.4148182,
+        "category": "Dexs",
+        "change_1d": -2.8025606678896082,
+        "change_7d": -12.933601702368719
+      },
+      {
+        "name": "Sanctum Validator LSTs",
+        "tvl": 936999267.3581227,
+        "category": "Liquid Staking",
+        "change_1d": -5.663450162037435,
+        "change_7d": -18.060858585325008
+      },
+      {
+        "name": "Jupiter Perpetual Exchange",
+        "tvl": 862734989.8851918,
+        "category": "Derivatives",
+        "change_1d": -1.8737405642803253,
+        "change_7d": -23.568746480973232
+      },
+      {
+        "name": "Jupiter Staked SOL",
+        "tvl": 838086481.5960361,
+        "category": "Liquid Staking",
+        "change_1d": -3.3194985405530844,
+        "change_7d": -10.591750100102658
+      },
+      {
+        "name": "Binance Staked SOL",
+        "tvl": 715205727.9934937,
+        "category": "Liquid Staking",
+        "change_1d": -6.742948336335985,
+        "change_7d": -25.935017722166094
+      },
+      {
+        "name": "Bybit",
+        "tvl": 573173308.1376336,
+        "category": "CEX",
+        "change_1d": -1.2385132329437454,
+        "change_7d": -7.460434148615221
+      },
+      {
+        "name": "BlackRock BUIDL",
+        "tvl": 552487134.47,
+        "category": "RWA",
+        "change_1d": 12.698711952019764,
+        "change_7d": 18.205165783484986
+      },
+      {
+        "name": "OKX",
+        "tvl": 438596685.72071165,
+        "category": "CEX",
+        "change_1d": -1.212924926049027,
+        "change_7d": -8.387026169533812
+      },
+      {
+        "name": "Gate",
+        "tvl": 380300392.2192028,
+        "category": "CEX",
+        "change_1d": -1.1504311112035879,
+        "change_7d": -11.47162698116017
+      },
+      {
+        "name": "Sentora",
+        "tvl": 343295859.829266,
+        "category": "Risk Curators",
+        "change_1d": 0.35407249891801484,
+        "change_7d": 6.348728339379292
+      }
+    ],
+    "tvl_history_7d": [
+      {
+        "date": "2026-02-05",
+        "tvl": 6957878163
+      },
+      {
+        "date": "2026-02-06",
+        "tvl": 6112601874
+      },
+      {
+        "date": "2026-02-07",
+        "tvl": 6412914681
+      },
+      {
+        "date": "2026-02-08",
+        "tvl": 6460895394
+      },
+      {
+        "date": "2026-02-09",
+        "tvl": 6487139578
+      },
+      {
+        "date": "2026-02-10",
+        "tvl": 6463835462
+      },
+      {
+        "date": "2026-02-11",
+        "tvl": 6368312688
+      }
+    ],
+    "total_protocols_on_solana": 357
+  },
+  "alerts": [
+    {
+      "severity": "HIGH",
+      "type": "VALIDATORS_DELINQUENT",
+      "message": "\ud83d\udea8 2.4% validators delinquent (19 nodes)",
+      "value": 2.36
+    }
+  ]
+}

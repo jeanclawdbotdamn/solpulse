@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolPulse — Solana Health Dashboard</title>
+<style>
+  :root { --bg: #0a0e1a; --card: #131a2e; --accent: #9945FF; --accent2: #14F195; --text: #e0e0e0; --dim: #888; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; padding: 20px; max-width: 1400px; margin: 0 auto; }
+  h1 { color: var(--accent2); font-size: 2em; margin-bottom: 4px; }
+  h2 { color: var(--accent); font-size: 1.2em; margin: 20px 0 12px; text-transform: uppercase; letter-spacing: 1px; }
+  .subtitle { color: var(--dim); font-size: 0.9em; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+  .card { background: var(--card); border-radius: 12px; padding: 20px; border: 1px solid rgba(255,255,255,0.06); }
+  .card .label { color: var(--dim); font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px; }
+  .card .value { font-size: 1.8em; font-weight: 700; margin: 8px 0 4px; color: var(--accent2); }
+  .card .detail { color: var(--dim); font-size: 0.85em; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th { text-align: left; color: var(--accent); font-size: 0.75em; text-transform: uppercase; letter-spacing: 1px; padding: 8px 12px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  td { padding: 8px 12px; border-bottom: 1px solid rgba(255,255,255,0.04); font-size: 0.9em; }
+  tr:hover { background: rgba(255,255,255,0.02); }
+  code { background: rgba(153,69,255,0.15); padding: 2px 6px; border-radius: 4px; font-size: 0.85em; color: var(--accent); }
+  .alerts-section { margin: 16px 0; }
+  .header-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .sol-price { text-align: right; }
+  .sol-price .price { font-size: 1.6em; font-weight: 700; }
+  .sol-price .change { font-size: 1em; }
+  .logo { font-size: 2.5em; }
+  canvas { max-width: 100%; margin: 12px 0; }
+  footer { text-align: center; color: var(--dim); margin-top: 40px; padding: 20px; font-size: 0.8em; border-top: 1px solid rgba(255,255,255,0.05); }
+  @media(max-width:768px) { .grid { grid-template-columns: 1fr 1fr; } h1 { font-size: 1.4em; } }
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <div>
+    <h1><span class="logo">🔆</span> SolPulse</h1>
+    <div class="subtitle">Autonomous Solana Health Monitor — 2026-02-11T16:03:09.978187Z</div>
+  </div>
+  <div class="sol-price">
+    <div class="price">$79.83</div>
+    <div class="change" style="color:#ff4444">-5.2% (24h)</div>
+  </div>
+</div>
+
+<h2>🚨 Alerts</h2>
+<div class="alerts-section"><div class="alert" style="border-left:4px solid #ff4444;padding:8px 16px;margin:4px 0;background:rgba(255,255,255,0.05);border-radius:0 8px 8px 0"><span class="badge" style="background:#ff4444;color:#000;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold">HIGH</span> 🚨 2.4% validators delinquent (19 nodes)</div></div>
+
+<h2>📡 Network Health</h2>
+<div class="grid">
+  <div class="card"><div class="label">Current Slot</div><div class="value">399,575,453</div></div>
+  <div class="card"><div class="label">Block Height</div><div class="value">377,690,735</div></div>
+  <div class="card"><div class="label">Epoch</div><div class="value">924</div><div class="detail">94.3% complete</div></div>
+  <div class="card"><div class="label">Avg TPS</div><div class="value">3,655</div><div class="detail">Max: 3,799 · Min: 3,422</div></div>
+  <div class="card"><div class="label">Slot Time</div><div class="value">0.391s</div></div>
+  <div class="card"><div class="label">Solana TVL</div><div class="value">$6.37B</div><div class="detail">Rank #2</div></div>
+</div>
+
+<h2>🏛️ Validators (805 total)</h2>
+<div class="grid">
+  <div class="card"><div class="label">Active</div><div class="value">786</div></div>
+  <div class="card"><div class="label">Delinquent</div><div class="value" style="color:#ff4444">19</div><div class="detail">2.4%</div></div>
+  <div class="card"><div class="label">Total Stake</div><div class="value">418,036,348</div><div class="detail">SOL staked</div></div>
+</div>
+<div class="card" style="margin-top:12px">
+<table><tr><th>Validator</th><th>Stake (SOL)</th><th>Commission</th></tr><tr><td><code>he1iusunGwqrNtafDtLd...</code></td><td>14,548,118</td><td>0%</td></tr><tr><td><code>CatzoSMUkTRidT5DwBxA...</code></td><td>13,073,236</td><td>0%</td></tr><tr><td><code>CcaHc2L43ZWjwCHART3o...</code></td><td>12,611,310</td><td>7%</td></tr><tr><td><code>3N7s9zXMZ4QqvHQR15t5...</code></td><td>11,116,010</td><td>0%</td></tr><tr><td><code>26pV97Ce83ZQ6Kz9XT4t...</code></td><td>8,547,241</td><td>7%</td></tr></table>
+</div>
+
+<h2>🐋 Whale Wallets</h2>
+<div class="card">
+<table><tr><th>Name</th><th>Address</th><th>Balance (SOL)</th><th>Recent Txs</th></tr><tr><td>Binance Hot Wallet</td><td><code>9WzDXwBbmkg8...AWWM</code></td><td>13,408,915.34</td><td>5</td></tr><tr><td>Coinbase</td><td><code>2AQdpHJ2JpcE...Picm</code></td><td>35,275.08</td><td>5</td></tr><tr><td>FTX (Alameda)</td><td><code>H8sMJSCQxfKi...3WjS</code></td><td>120,314.77</td><td>0</td></tr><tr><td>Kraken</td><td><code>3yFwqXBfZY4j...Dy1E</code></td><td>1.00</td><td>0</td></tr><tr><td>Phantom Treasury</td><td><code>GJRs4FwHtemZ...7npE</code></td><td>35,991.47</td><td>0</td></tr><tr><td>Jupiter Aggregator</td><td><code>5tzFkiKscXHK...uAi9</code></td><td>1,861,826.36</td><td>0</td></tr></table>
+</div>
+
+<h2>⚙️ Program Activity</h2>
+<div class="card">
+<table><tr><th>Program</th><th>Address</th><th>Recent Txs</th><th>Latest Slot</th></tr><tr><td>⚪ Jupiter v6</td><td><code>JUP6LkbZbjS1...TaV4</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Raydium AMM</td><td><code>675kPX9MHTjS...1Mp8</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Orca Whirlpool</td><td><code>whirLbMiicVd...tyCc</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Raydium CLMM</td><td><code>CAMMCzo5YL8w...rWqK</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Mercurial/Meteora</td><td><code>MERLuDFBMmsH...HKky</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Marinade Finance</td><td><code>MarBmsSgKXdr...q7aD</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Serum/OpenBook</td><td><code>srmqPvymJeFK...JtPX</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Phoenix DEX</td><td><code>PhoeNiXZ8ByJ...qdXY</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Tensor</td><td><code>TCMPhJdwDryo...ZsDp</code></td><td>0</td><td>None</td></tr><tr><td>⚪ Magic Eden v2</td><td><code>M2mx93ekt1fm...aF7K</code></td><td>0</td><td>None</td></tr></table>
+</div>
+
+<h2>💰 DeFi Protocols on Solana</h2>
+<div class="card">
+<table><tr><th>Protocol</th><th>Category</th><th>TVL</th><th>24h Change</th></tr><tr><td>Kamino Lend</td><td>Lending</td><td>$1649.3M</td><td>-1.9%</td></tr><tr><td>Binance CEX</td><td>CEX</td><td>$1503.6M</td><td>-2.5%</td></tr><tr><td>Jito Liquid Staking</td><td>Liquid Staking</td><td>$1092.0M</td><td>-4.6%</td></tr><tr><td>DoubleZero Staked SOL</td><td>Liquid Staking</td><td>$1075.6M</td><td>-3.2%</td></tr><tr><td>Jupiter Lend</td><td>Lending</td><td>$1057.3M</td><td>-0.8%</td></tr><tr><td>Raydium AMM</td><td>Dexs</td><td>$982.3M</td><td>-2.8%</td></tr><tr><td>Sanctum Validator LSTs</td><td>Liquid Staking</td><td>$937.0M</td><td>-5.7%</td></tr><tr><td>Jupiter Perpetual Exchange</td><td>Derivatives</td><td>$862.7M</td><td>-1.9%</td></tr><tr><td>Jupiter Staked SOL</td><td>Liquid Staking</td><td>$838.1M</td><td>-3.3%</td></tr><tr><td>Binance Staked SOL</td><td>Liquid Staking</td><td>$715.2M</td><td>-6.7%</td></tr><tr><td>Bybit</td><td>CEX</td><td>$573.2M</td><td>-1.2%</td></tr><tr><td>BlackRock BUIDL</td><td>RWA</td><td>$552.5M</td><td>+12.7%</td></tr><tr><td>OKX</td><td>CEX</td><td>$438.6M</td><td>-1.2%</td></tr><tr><td>Gate</td><td>CEX</td><td>$380.3M</td><td>-1.2%</td></tr><tr><td>Sentora</td><td>Risk Curators</td><td>$343.3M</td><td>+0.4%</td></tr></table>
+</div>
+
+<h2>📊 TVL History (7 Day)</h2>
+<div class="card">
+<canvas id="tvlChart" height="80"></canvas>
+</div>
+
+<script>
+// Simple canvas chart - no dependencies
+(function() {
+  const labels = ["02-05", "02-06", "02-07", "02-08", "02-09", "02-10", "02-11"];
+  const values = [6.96, 6.11, 6.41, 6.46, 6.49, 6.46, 6.37];
+  if (!values.length) return;
+  const canvas = document.getElementById('tvlChart');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width = canvas.offsetWidth;
+  const H = canvas.height = 200;
+  const pad = {t:30,r:20,b:30,l:60};
+  const w = W-pad.l-pad.r, h = H-pad.t-pad.b;
+  const min = Math.min(...values)*0.98, max = Math.max(...values)*1.02;
+  const range = max-min||1;
+
+  ctx.fillStyle = '#131a2e';
+  ctx.fillRect(0,0,W,H);
+
+  // Grid
+  ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+  for(let i=0;i<5;i++) {
+    const y = pad.t + (h/4)*i;
+    ctx.beginPath(); ctx.moveTo(pad.l,y); ctx.lineTo(W-pad.r,y); ctx.stroke();
+    ctx.fillStyle='#888'; ctx.font='11px sans-serif'; ctx.textAlign='right';
+    ctx.fillText('$'+(max-(range/4)*i).toFixed(2)+'B', pad.l-8, y+4);
+  }
+
+  // Line
+  const grad = ctx.createLinearGradient(0,pad.t,0,H-pad.b);
+  grad.addColorStop(0,'rgba(20,241,149,0.3)');
+  grad.addColorStop(1,'rgba(20,241,149,0)');
+
+  ctx.beginPath();
+  values.forEach((v,i) => {
+    const x = pad.l + (w/(values.length-1||1))*i;
+    const y = pad.t + h - ((v-min)/range)*h;
+    i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.strokeStyle='#14F195'; ctx.lineWidth=2.5; ctx.stroke();
+
+  // Fill
+  const lastX = pad.l + w;
+  ctx.lineTo(lastX, H-pad.b);
+  ctx.lineTo(pad.l, H-pad.b);
+  ctx.closePath();
+  ctx.fillStyle=grad; ctx.fill();
+
+  // Labels
+  ctx.fillStyle='#888'; ctx.font='11px sans-serif'; ctx.textAlign='center';
+  labels.forEach((l,i) => {
+    const x = pad.l + (w/(labels.length-1||1))*i;
+    ctx.fillText(l, x, H-8);
+  });
+
+  // Dots
+  values.forEach((v,i) => {
+    const x = pad.l + (w/(values.length-1||1))*i;
+    const y = pad.t + h - ((v-min)/range)*h;
+    ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2);
+    ctx.fillStyle='#14F195'; ctx.fill();
+    ctx.strokeStyle='#0a0e1a'; ctx.lineWidth=2; ctx.stroke();
+  });
+})();
+</script>
+
+<footer>
+  SolPulse v1.0 — Autonomous Solana Health Monitor & Alert Agent<br>
+  Built with ❤️ by an AI agent · Pure Python · Zero dependencies · MIT License<br>
+  Data sources: Solana RPC (onchain) · DeFiLlama · CoinGecko
+</footer>
+</body>
+</html>
